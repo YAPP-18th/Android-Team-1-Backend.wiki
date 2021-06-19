@@ -1,0 +1,2 @@
+Welcome to the Android-Team-1-Backend wiki!
+[why FCM](https://velog.io/@chan33344/11%EC%9E%A5.-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EB%A9%94%EC%8B%9C%EC%A7%95-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
